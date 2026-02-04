@@ -1,5 +1,5 @@
 [project]
-name = "reversecore-mcp"
+name = "iflow-mcp_developermode-korea_reversecore-mcp"
 version = "1.0.0"
 description = "MCP Server for Reverse Engineering with Binary Analysis Tools"
 readme = "README.md"
@@ -17,6 +17,14 @@ dependencies = [
     "loguru",
     "orjson",
 ]
+
+[project.scripts]
+reversecore-mcp = "reversecore_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["reversecore_mcp*", "server"]
+exclude = ["tests*", "docs*", "scripts*", "templates*"]
 
 [project.optional-dependencies]
 # Binary analysis tools
@@ -52,7 +60,7 @@ cli = [
 
 # Full installation (all features)
 full = [
-    "reversecore-mcp[analysis,viz,ghidra,cli]",
+    "iflow-mcp_developermode-korea_reversecore-mcp[analysis,viz,ghidra,cli]",
 ]
 
 [tool.ruff]

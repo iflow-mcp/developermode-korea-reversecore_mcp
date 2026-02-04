@@ -353,6 +353,14 @@ class Config:
     def max_emulation_instructions(self) -> int:
         return self._settings.max_emulation_instructions
 
+    @property
+    def file_retention_minutes(self) -> int:
+        return self._settings.file_retention_minutes
+
+    @property
+    def file_retention_minutes(self) -> int:
+        return self._settings.file_retention_minutes
+
     @classmethod
     def from_env(cls) -> "Config":
         """Build a Config instance from environment variables."""
